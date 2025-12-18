@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nested Div Example</title>
+  <style>
+    .outer {
+      border: 2px solid black;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+    .inner {
+      border: 2px dashed blue;
+      padding: 10px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- First parent div -->
+  <div class="outer">
+    <h3>Outer Div 1</h3>
+    <div class="inner">Inner Div 1</div>
+    <div class="inner">Inner Div 2</div>
+  </div>
+
+  <!-- Second parent div -->
+  <div class="outer">
+    <h3>Outer Div 2</h3>
+    <div class="inner">Inner Div 3</div>
+    <div class="inner">Inner Div 4</div>
+  </div>
+
+</body>
+</html>
